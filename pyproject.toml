@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "real-estate-tokenisation"
+version = "1.0.0"
+description = "Fractional real-estate tokenisation platform: KYC whitelist, rent distribution, yield and IRR analytics"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Arun Patil" }]
+keywords = ["tokenisation", "rwa", "web3", "fintech"]
+dependencies = []
+
+[project.scripts]
+real-estate-tokenisation = "real_estate.cli:main"
+
+[tool.setuptools]
+packages = ["real_estate"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
